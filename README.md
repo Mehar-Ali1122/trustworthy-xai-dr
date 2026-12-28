@@ -1,5 +1,5 @@
 # Trustworthy Explainable AI for Diabetic Retinopathy Grading
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25712456.svg)](https://doi.org/10.5281/zenodo.25712456)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25712456-blue)](https://doi.org/10.5281/zenodo.25712456)
 
 Code and executed notebooks for the manuscript
 
@@ -7,7 +7,10 @@ Code and executed notebooks for the manuscript
 > A joint faithfulness, sanity, and plausibility benchmark across vision transformer
 > architectures,” manuscript, 2026. Code archived at https://doi.org/10.5281/zenodo.25712456
 
-Table and figure numbers below follow the manuscript (Tables 1–6, Figs. 1–6).
+Table and figure numbers below (Tables 1–6, Figs. 1–6) follow the version of the manuscript archived with v1.0.0.
+In the IEEE J-BHI version, Tables 1–6 are Tables I–VI and Figs. 1–2 keep their numbers; Figs. 3 and 4 (sanity by depth,
+per-lesion plausibility) are Supplementary Figs. S1 and S2, Fig. 5 (synthesis) is Fig. 3, and Fig. 6 (qualitative panel) is Fig. 4.
+The reviewer robustness results in `results/reviewer_analysis/` appear as Supplementary Fig. S3 and Tables S2–S4.
 
 The study grades diabetic retinopathy (grades 0–4) with two ImageNet-pretrained vision
 transformers (ViT-B/16 and Swin-Tiny) on two public datasets (IDRiD and APTOS-2019), then scores
