@@ -1,0 +1,7 @@
+explainer,union_ratio,union_sd,n_images,MA,HE,EX,SE,lesion_mean
+Control: high-pass σ=8,3.344,2.193,81,1.145,1.612,6.313,45.175,13.561
+Control: high-pass σ=2,3.095,1.614,81,2.036,1.754,8.359,8.574,5.181
+Control: Sobel,2.415,0.783,81,1.594,1.802,3.477,3.9,2.693
+Control: brightness,2.136,1.452,81,0.893,0.698,4.903,7.378,3.468
+Control: uniform random,1.02,0.042,81,1.552,1.061,1.078,1.06,1.188
+Control: inverted green,0.878,0.295,81,1.1,1.563,0.584,0.565,0.953

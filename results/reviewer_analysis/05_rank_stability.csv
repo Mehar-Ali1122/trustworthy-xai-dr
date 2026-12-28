@@ -1,0 +1,5 @@
+run,kendall_W,top_per_seed,selected_per_seed,selected_stable,IG_top_in_seeds
+ViT-B16_IDRiD,1.0,"{1: 'IntegratedGradients', 7: 'IntegratedGradients', 42: 'IntegratedGradients'}","{1: 'GradCAM', 7: 'GradCAM', 42: 'GradCAM'}",True,3
+Swin-T_IDRiD,1.0,"{1: 'GradCAM', 7: 'GradCAM', 42: 'GradCAM'}","{1: 'GradCAM', 7: 'GradCAM', 42: 'GradCAM'}",True,0
+ViT-B16_APTOS,0.956,"{1: 'IntegratedGradients', 7: 'IntegratedGradients', 42: 'IntegratedGradients'}","{1: 'GradCAM', 7: 'TransformerAttribution', 42: 'TransformerAttribution'}",False,3
+Swin-T_APTOS,0.956,"{1: 'GradCAM', 7: 'IntegratedGradients', 42: 'IntegratedGradients'}","{1: 'GradCAM', 7: 'GradCAM', 42: 'GradCAM'}",True,2

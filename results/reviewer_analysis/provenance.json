@@ -1,0 +1,26 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "scipy": "1.16.3",
+ "n_boot": 5000,
+ "rng_seed": 0,
+ "inputs": {
+  "ViT-B16_IDRiD": {
+   "zip": "/content/drive/MyDrive/22_07_2026_IDRiD_Dataset_IEEE/results_ViT-B16_IDRiD.zip",
+   "sha256": "a8a5addffc99b4959a8b907d11cb7b871b266bdf72528d1dc486868483caa99f"
+  },
+  "Swin-T_IDRiD": {
+   "zip": "/content/drive/MyDrive/22_07_2026_IDRiD_Dataset_IEEE/results_Swin-T_IDRiD.zip",
+   "sha256": "34a3e9f7e57b63355bd8d8411e579ed9330a28036962b8d37d9c4c32f4727832"
+  },
+  "ViT-B16_APTOS": {
+   "zip": "/content/drive/MyDrive/22_07_2026_IDRiD_Dataset_IEEE/results_ViT-B16_APTOS.zip",
+   "sha256": "021cd542c43eed9b058707cbd853a6fedcff3f6b63d76dd30c327b02ff29c2a3"
+  },
+  "Swin-T_APTOS": {
+   "zip": "/content/drive/MyDrive/22_07_2026_IDRiD_Dataset_IEEE/results_Swin-T_APTOS.zip",
+   "sha256": "82aaf2032b0fa413acaccde256d60e40e4cfd9dfadcdb07cbc7da9842f161741"
+  }
+ }
+}

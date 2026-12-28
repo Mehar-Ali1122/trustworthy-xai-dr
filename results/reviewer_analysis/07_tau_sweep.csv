@@ -1,0 +1,645 @@
+run,tau,n_pass,selected,IG_pass,GradCAM_pass
+ViT-B16_IDRiD,0.05,0,(none pass),False,False
+ViT-B16_IDRiD,0.055,0,(none pass),False,False
+ViT-B16_IDRiD,0.06,0,(none pass),False,False
+ViT-B16_IDRiD,0.065,0,(none pass),False,False
+ViT-B16_IDRiD,0.07,0,(none pass),False,False
+ViT-B16_IDRiD,0.075,0,(none pass),False,False
+ViT-B16_IDRiD,0.08,0,(none pass),False,False
+ViT-B16_IDRiD,0.085,0,(none pass),False,False
+ViT-B16_IDRiD,0.09,0,(none pass),False,False
+ViT-B16_IDRiD,0.095,0,(none pass),False,False
+ViT-B16_IDRiD,0.1,0,(none pass),False,False
+ViT-B16_IDRiD,0.105,0,(none pass),False,False
+ViT-B16_IDRiD,0.11,0,(none pass),False,False
+ViT-B16_IDRiD,0.115,0,(none pass),False,False
+ViT-B16_IDRiD,0.12,0,(none pass),False,False
+ViT-B16_IDRiD,0.125,0,(none pass),False,False
+ViT-B16_IDRiD,0.13,2,GradCAM,False,True
+ViT-B16_IDRiD,0.135,2,GradCAM,False,True
+ViT-B16_IDRiD,0.14,2,GradCAM,False,True
+ViT-B16_IDRiD,0.145,2,GradCAM,False,True
+ViT-B16_IDRiD,0.15,2,GradCAM,False,True
+ViT-B16_IDRiD,0.155,2,GradCAM,False,True
+ViT-B16_IDRiD,0.16,2,GradCAM,False,True
+ViT-B16_IDRiD,0.165,2,GradCAM,False,True
+ViT-B16_IDRiD,0.17,2,GradCAM,False,True
+ViT-B16_IDRiD,0.175,2,GradCAM,False,True
+ViT-B16_IDRiD,0.18,2,GradCAM,False,True
+ViT-B16_IDRiD,0.185,2,GradCAM,False,True
+ViT-B16_IDRiD,0.19,2,GradCAM,False,True
+ViT-B16_IDRiD,0.195,2,GradCAM,False,True
+ViT-B16_IDRiD,0.2,2,GradCAM,False,True
+ViT-B16_IDRiD,0.205,2,GradCAM,False,True
+ViT-B16_IDRiD,0.21,2,GradCAM,False,True
+ViT-B16_IDRiD,0.215,2,GradCAM,False,True
+ViT-B16_IDRiD,0.22,2,GradCAM,False,True
+ViT-B16_IDRiD,0.225,2,GradCAM,False,True
+ViT-B16_IDRiD,0.23,2,GradCAM,False,True
+ViT-B16_IDRiD,0.235,2,GradCAM,False,True
+ViT-B16_IDRiD,0.24,2,GradCAM,False,True
+ViT-B16_IDRiD,0.245,2,GradCAM,False,True
+ViT-B16_IDRiD,0.25,2,GradCAM,False,True
+ViT-B16_IDRiD,0.255,2,GradCAM,False,True
+ViT-B16_IDRiD,0.26,2,GradCAM,False,True
+ViT-B16_IDRiD,0.265,2,GradCAM,False,True
+ViT-B16_IDRiD,0.27,2,GradCAM,False,True
+ViT-B16_IDRiD,0.275,2,GradCAM,False,True
+ViT-B16_IDRiD,0.28,2,GradCAM,False,True
+ViT-B16_IDRiD,0.285,2,GradCAM,False,True
+ViT-B16_IDRiD,0.29,2,GradCAM,False,True
+ViT-B16_IDRiD,0.295,2,GradCAM,False,True
+ViT-B16_IDRiD,0.3,2,GradCAM,False,True
+ViT-B16_IDRiD,0.305,2,GradCAM,False,True
+ViT-B16_IDRiD,0.31,2,GradCAM,False,True
+ViT-B16_IDRiD,0.315,2,GradCAM,False,True
+ViT-B16_IDRiD,0.32,2,GradCAM,False,True
+ViT-B16_IDRiD,0.325,2,GradCAM,False,True
+ViT-B16_IDRiD,0.33,2,GradCAM,False,True
+ViT-B16_IDRiD,0.335,2,GradCAM,False,True
+ViT-B16_IDRiD,0.34,2,GradCAM,False,True
+ViT-B16_IDRiD,0.345,2,GradCAM,False,True
+ViT-B16_IDRiD,0.35,2,GradCAM,False,True
+ViT-B16_IDRiD,0.355,2,GradCAM,False,True
+ViT-B16_IDRiD,0.36,2,GradCAM,False,True
+ViT-B16_IDRiD,0.365,2,GradCAM,False,True
+ViT-B16_IDRiD,0.37,2,GradCAM,False,True
+ViT-B16_IDRiD,0.375,2,GradCAM,False,True
+ViT-B16_IDRiD,0.38,2,GradCAM,False,True
+ViT-B16_IDRiD,0.385,2,GradCAM,False,True
+ViT-B16_IDRiD,0.39,2,GradCAM,False,True
+ViT-B16_IDRiD,0.395,2,GradCAM,False,True
+ViT-B16_IDRiD,0.4,2,GradCAM,False,True
+ViT-B16_IDRiD,0.405,2,GradCAM,False,True
+ViT-B16_IDRiD,0.41,2,GradCAM,False,True
+ViT-B16_IDRiD,0.415,2,GradCAM,False,True
+ViT-B16_IDRiD,0.42,2,GradCAM,False,True
+ViT-B16_IDRiD,0.425,3,GradCAM,False,True
+ViT-B16_IDRiD,0.43,3,GradCAM,False,True
+ViT-B16_IDRiD,0.435,3,GradCAM,False,True
+ViT-B16_IDRiD,0.44,3,GradCAM,False,True
+ViT-B16_IDRiD,0.445,3,GradCAM,False,True
+ViT-B16_IDRiD,0.45,3,GradCAM,False,True
+ViT-B16_IDRiD,0.455,3,GradCAM,False,True
+ViT-B16_IDRiD,0.46,3,GradCAM,False,True
+ViT-B16_IDRiD,0.465,3,GradCAM,False,True
+ViT-B16_IDRiD,0.47,3,GradCAM,False,True
+ViT-B16_IDRiD,0.475,3,GradCAM,False,True
+ViT-B16_IDRiD,0.48,3,GradCAM,False,True
+ViT-B16_IDRiD,0.485,3,GradCAM,False,True
+ViT-B16_IDRiD,0.49,3,GradCAM,False,True
+ViT-B16_IDRiD,0.495,3,GradCAM,False,True
+ViT-B16_IDRiD,0.5,3,GradCAM,False,True
+ViT-B16_IDRiD,0.505,3,GradCAM,False,True
+ViT-B16_IDRiD,0.51,3,GradCAM,False,True
+ViT-B16_IDRiD,0.515,3,GradCAM,False,True
+ViT-B16_IDRiD,0.52,3,GradCAM,False,True
+ViT-B16_IDRiD,0.525,3,GradCAM,False,True
+ViT-B16_IDRiD,0.53,3,GradCAM,False,True
+ViT-B16_IDRiD,0.535,3,GradCAM,False,True
+ViT-B16_IDRiD,0.54,3,GradCAM,False,True
+ViT-B16_IDRiD,0.545,3,GradCAM,False,True
+ViT-B16_IDRiD,0.55,3,GradCAM,False,True
+ViT-B16_IDRiD,0.555,3,GradCAM,False,True
+ViT-B16_IDRiD,0.56,3,GradCAM,False,True
+ViT-B16_IDRiD,0.565,3,GradCAM,False,True
+ViT-B16_IDRiD,0.57,3,GradCAM,False,True
+ViT-B16_IDRiD,0.575,3,GradCAM,False,True
+ViT-B16_IDRiD,0.58,3,GradCAM,False,True
+ViT-B16_IDRiD,0.585,3,GradCAM,False,True
+ViT-B16_IDRiD,0.59,3,GradCAM,False,True
+ViT-B16_IDRiD,0.595,3,GradCAM,False,True
+ViT-B16_IDRiD,0.6,3,GradCAM,False,True
+ViT-B16_IDRiD,0.605,3,GradCAM,False,True
+ViT-B16_IDRiD,0.61,3,GradCAM,False,True
+ViT-B16_IDRiD,0.615,3,GradCAM,False,True
+ViT-B16_IDRiD,0.62,3,GradCAM,False,True
+ViT-B16_IDRiD,0.625,3,GradCAM,False,True
+ViT-B16_IDRiD,0.63,3,GradCAM,False,True
+ViT-B16_IDRiD,0.635,3,GradCAM,False,True
+ViT-B16_IDRiD,0.64,3,GradCAM,False,True
+ViT-B16_IDRiD,0.645,3,GradCAM,False,True
+ViT-B16_IDRiD,0.65,3,GradCAM,False,True
+ViT-B16_IDRiD,0.655,3,GradCAM,False,True
+ViT-B16_IDRiD,0.66,3,GradCAM,False,True
+ViT-B16_IDRiD,0.665,3,GradCAM,False,True
+ViT-B16_IDRiD,0.67,3,GradCAM,False,True
+ViT-B16_IDRiD,0.675,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.68,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.685,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.69,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.695,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.7,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.705,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.71,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.715,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.72,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.725,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.73,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.735,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.74,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.745,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.75,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.755,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.76,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.765,4,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.77,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.775,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.78,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.785,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.79,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.795,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.8,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.805,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.81,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.815,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.82,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.825,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.83,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.835,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.84,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.845,5,IntegratedGradients,True,True
+ViT-B16_IDRiD,0.85,5,IntegratedGradients,True,True
+Swin-T_IDRiD,0.05,0,(none pass),False,False
+Swin-T_IDRiD,0.055,0,(none pass),False,False
+Swin-T_IDRiD,0.06,0,(none pass),False,False
+Swin-T_IDRiD,0.065,0,(none pass),False,False
+Swin-T_IDRiD,0.07,0,(none pass),False,False
+Swin-T_IDRiD,0.075,0,(none pass),False,False
+Swin-T_IDRiD,0.08,0,(none pass),False,False
+Swin-T_IDRiD,0.085,0,(none pass),False,False
+Swin-T_IDRiD,0.09,0,(none pass),False,False
+Swin-T_IDRiD,0.095,0,(none pass),False,False
+Swin-T_IDRiD,0.1,0,(none pass),False,False
+Swin-T_IDRiD,0.105,0,(none pass),False,False
+Swin-T_IDRiD,0.11,0,(none pass),False,False
+Swin-T_IDRiD,0.115,0,(none pass),False,False
+Swin-T_IDRiD,0.12,0,(none pass),False,False
+Swin-T_IDRiD,0.125,0,(none pass),False,False
+Swin-T_IDRiD,0.13,0,(none pass),False,False
+Swin-T_IDRiD,0.135,0,(none pass),False,False
+Swin-T_IDRiD,0.14,0,(none pass),False,False
+Swin-T_IDRiD,0.145,0,(none pass),False,False
+Swin-T_IDRiD,0.15,0,(none pass),False,False
+Swin-T_IDRiD,0.155,0,(none pass),False,False
+Swin-T_IDRiD,0.16,0,(none pass),False,False
+Swin-T_IDRiD,0.165,1,TransformerAttribution,False,False
+Swin-T_IDRiD,0.17,2,TokenNorm (Swin surrogate),False,False
+Swin-T_IDRiD,0.175,2,TokenNorm (Swin surrogate),False,False
+Swin-T_IDRiD,0.18,2,TokenNorm (Swin surrogate),False,False
+Swin-T_IDRiD,0.185,2,TokenNorm (Swin surrogate),False,False
+Swin-T_IDRiD,0.19,2,TokenNorm (Swin surrogate),False,False
+Swin-T_IDRiD,0.195,2,TokenNorm (Swin surrogate),False,False
+Swin-T_IDRiD,0.2,3,GradCAM,False,True
+Swin-T_IDRiD,0.205,3,GradCAM,False,True
+Swin-T_IDRiD,0.21,3,GradCAM,False,True
+Swin-T_IDRiD,0.215,3,GradCAM,False,True
+Swin-T_IDRiD,0.22,3,GradCAM,False,True
+Swin-T_IDRiD,0.225,3,GradCAM,False,True
+Swin-T_IDRiD,0.23,3,GradCAM,False,True
+Swin-T_IDRiD,0.235,3,GradCAM,False,True
+Swin-T_IDRiD,0.24,3,GradCAM,False,True
+Swin-T_IDRiD,0.245,3,GradCAM,False,True
+Swin-T_IDRiD,0.25,3,GradCAM,False,True
+Swin-T_IDRiD,0.255,3,GradCAM,False,True
+Swin-T_IDRiD,0.26,3,GradCAM,False,True
+Swin-T_IDRiD,0.265,3,GradCAM,False,True
+Swin-T_IDRiD,0.27,3,GradCAM,False,True
+Swin-T_IDRiD,0.275,3,GradCAM,False,True
+Swin-T_IDRiD,0.28,3,GradCAM,False,True
+Swin-T_IDRiD,0.285,3,GradCAM,False,True
+Swin-T_IDRiD,0.29,3,GradCAM,False,True
+Swin-T_IDRiD,0.295,3,GradCAM,False,True
+Swin-T_IDRiD,0.3,4,GradCAM,False,True
+Swin-T_IDRiD,0.305,4,GradCAM,False,True
+Swin-T_IDRiD,0.31,4,GradCAM,False,True
+Swin-T_IDRiD,0.315,4,GradCAM,False,True
+Swin-T_IDRiD,0.32,4,GradCAM,False,True
+Swin-T_IDRiD,0.325,4,GradCAM,False,True
+Swin-T_IDRiD,0.33,4,GradCAM,False,True
+Swin-T_IDRiD,0.335,4,GradCAM,False,True
+Swin-T_IDRiD,0.34,4,GradCAM,False,True
+Swin-T_IDRiD,0.345,4,GradCAM,False,True
+Swin-T_IDRiD,0.35,4,GradCAM,False,True
+Swin-T_IDRiD,0.355,4,GradCAM,False,True
+Swin-T_IDRiD,0.36,4,GradCAM,False,True
+Swin-T_IDRiD,0.365,4,GradCAM,False,True
+Swin-T_IDRiD,0.37,4,GradCAM,False,True
+Swin-T_IDRiD,0.375,4,GradCAM,False,True
+Swin-T_IDRiD,0.38,4,GradCAM,False,True
+Swin-T_IDRiD,0.385,4,GradCAM,False,True
+Swin-T_IDRiD,0.39,4,GradCAM,False,True
+Swin-T_IDRiD,0.395,4,GradCAM,False,True
+Swin-T_IDRiD,0.4,4,GradCAM,False,True
+Swin-T_IDRiD,0.405,4,GradCAM,False,True
+Swin-T_IDRiD,0.41,4,GradCAM,False,True
+Swin-T_IDRiD,0.415,4,GradCAM,False,True
+Swin-T_IDRiD,0.42,4,GradCAM,False,True
+Swin-T_IDRiD,0.425,4,GradCAM,False,True
+Swin-T_IDRiD,0.43,4,GradCAM,False,True
+Swin-T_IDRiD,0.435,4,GradCAM,False,True
+Swin-T_IDRiD,0.44,4,GradCAM,False,True
+Swin-T_IDRiD,0.445,4,GradCAM,False,True
+Swin-T_IDRiD,0.45,4,GradCAM,False,True
+Swin-T_IDRiD,0.455,4,GradCAM,False,True
+Swin-T_IDRiD,0.46,4,GradCAM,False,True
+Swin-T_IDRiD,0.465,4,GradCAM,False,True
+Swin-T_IDRiD,0.47,4,GradCAM,False,True
+Swin-T_IDRiD,0.475,4,GradCAM,False,True
+Swin-T_IDRiD,0.48,4,GradCAM,False,True
+Swin-T_IDRiD,0.485,4,GradCAM,False,True
+Swin-T_IDRiD,0.49,4,GradCAM,False,True
+Swin-T_IDRiD,0.495,4,GradCAM,False,True
+Swin-T_IDRiD,0.5,4,GradCAM,False,True
+Swin-T_IDRiD,0.505,4,GradCAM,False,True
+Swin-T_IDRiD,0.51,4,GradCAM,False,True
+Swin-T_IDRiD,0.515,4,GradCAM,False,True
+Swin-T_IDRiD,0.52,4,GradCAM,False,True
+Swin-T_IDRiD,0.525,4,GradCAM,False,True
+Swin-T_IDRiD,0.53,4,GradCAM,False,True
+Swin-T_IDRiD,0.535,4,GradCAM,False,True
+Swin-T_IDRiD,0.54,4,GradCAM,False,True
+Swin-T_IDRiD,0.545,4,GradCAM,False,True
+Swin-T_IDRiD,0.55,4,GradCAM,False,True
+Swin-T_IDRiD,0.555,4,GradCAM,False,True
+Swin-T_IDRiD,0.56,4,GradCAM,False,True
+Swin-T_IDRiD,0.565,4,GradCAM,False,True
+Swin-T_IDRiD,0.57,4,GradCAM,False,True
+Swin-T_IDRiD,0.575,4,GradCAM,False,True
+Swin-T_IDRiD,0.58,4,GradCAM,False,True
+Swin-T_IDRiD,0.585,4,GradCAM,False,True
+Swin-T_IDRiD,0.59,4,GradCAM,False,True
+Swin-T_IDRiD,0.595,4,GradCAM,False,True
+Swin-T_IDRiD,0.6,4,GradCAM,False,True
+Swin-T_IDRiD,0.605,4,GradCAM,False,True
+Swin-T_IDRiD,0.61,4,GradCAM,False,True
+Swin-T_IDRiD,0.615,4,GradCAM,False,True
+Swin-T_IDRiD,0.62,4,GradCAM,False,True
+Swin-T_IDRiD,0.625,4,GradCAM,False,True
+Swin-T_IDRiD,0.63,4,GradCAM,False,True
+Swin-T_IDRiD,0.635,4,GradCAM,False,True
+Swin-T_IDRiD,0.64,4,GradCAM,False,True
+Swin-T_IDRiD,0.645,4,GradCAM,False,True
+Swin-T_IDRiD,0.65,5,GradCAM,True,True
+Swin-T_IDRiD,0.655,5,GradCAM,True,True
+Swin-T_IDRiD,0.66,5,GradCAM,True,True
+Swin-T_IDRiD,0.665,5,GradCAM,True,True
+Swin-T_IDRiD,0.67,5,GradCAM,True,True
+Swin-T_IDRiD,0.675,5,GradCAM,True,True
+Swin-T_IDRiD,0.68,5,GradCAM,True,True
+Swin-T_IDRiD,0.685,5,GradCAM,True,True
+Swin-T_IDRiD,0.69,5,GradCAM,True,True
+Swin-T_IDRiD,0.695,5,GradCAM,True,True
+Swin-T_IDRiD,0.7,5,GradCAM,True,True
+Swin-T_IDRiD,0.705,5,GradCAM,True,True
+Swin-T_IDRiD,0.71,5,GradCAM,True,True
+Swin-T_IDRiD,0.715,5,GradCAM,True,True
+Swin-T_IDRiD,0.72,5,GradCAM,True,True
+Swin-T_IDRiD,0.725,5,GradCAM,True,True
+Swin-T_IDRiD,0.73,5,GradCAM,True,True
+Swin-T_IDRiD,0.735,5,GradCAM,True,True
+Swin-T_IDRiD,0.74,5,GradCAM,True,True
+Swin-T_IDRiD,0.745,5,GradCAM,True,True
+Swin-T_IDRiD,0.75,5,GradCAM,True,True
+Swin-T_IDRiD,0.755,5,GradCAM,True,True
+Swin-T_IDRiD,0.76,5,GradCAM,True,True
+Swin-T_IDRiD,0.765,5,GradCAM,True,True
+Swin-T_IDRiD,0.77,5,GradCAM,True,True
+Swin-T_IDRiD,0.775,5,GradCAM,True,True
+Swin-T_IDRiD,0.78,5,GradCAM,True,True
+Swin-T_IDRiD,0.785,5,GradCAM,True,True
+Swin-T_IDRiD,0.79,5,GradCAM,True,True
+Swin-T_IDRiD,0.795,5,GradCAM,True,True
+Swin-T_IDRiD,0.8,5,GradCAM,True,True
+Swin-T_IDRiD,0.805,5,GradCAM,True,True
+Swin-T_IDRiD,0.81,5,GradCAM,True,True
+Swin-T_IDRiD,0.815,5,GradCAM,True,True
+Swin-T_IDRiD,0.82,5,GradCAM,True,True
+Swin-T_IDRiD,0.825,5,GradCAM,True,True
+Swin-T_IDRiD,0.83,5,GradCAM,True,True
+Swin-T_IDRiD,0.835,5,GradCAM,True,True
+Swin-T_IDRiD,0.84,5,GradCAM,True,True
+Swin-T_IDRiD,0.845,5,GradCAM,True,True
+Swin-T_IDRiD,0.85,5,GradCAM,True,True
+ViT-B16_APTOS,0.05,0,(none pass),False,False
+ViT-B16_APTOS,0.055,0,(none pass),False,False
+ViT-B16_APTOS,0.06,0,(none pass),False,False
+ViT-B16_APTOS,0.065,0,(none pass),False,False
+ViT-B16_APTOS,0.07,0,(none pass),False,False
+ViT-B16_APTOS,0.075,0,(none pass),False,False
+ViT-B16_APTOS,0.08,0,(none pass),False,False
+ViT-B16_APTOS,0.085,0,(none pass),False,False
+ViT-B16_APTOS,0.09,0,(none pass),False,False
+ViT-B16_APTOS,0.095,0,(none pass),False,False
+ViT-B16_APTOS,0.1,0,(none pass),False,False
+ViT-B16_APTOS,0.105,0,(none pass),False,False
+ViT-B16_APTOS,0.11,0,(none pass),False,False
+ViT-B16_APTOS,0.115,0,(none pass),False,False
+ViT-B16_APTOS,0.12,0,(none pass),False,False
+ViT-B16_APTOS,0.125,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.13,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.135,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.14,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.145,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.15,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.155,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.16,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.165,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.17,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.175,1,TransformerAttribution,False,False
+ViT-B16_APTOS,0.18,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.185,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.19,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.195,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.2,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.205,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.21,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.215,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.22,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.225,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.23,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.235,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.24,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.245,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.25,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.255,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.26,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.265,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.27,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.275,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.28,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.285,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.29,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.295,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.3,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.305,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.31,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.315,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.32,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.325,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.33,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.335,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.34,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.345,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.35,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.355,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.36,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.365,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.37,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.375,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.38,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.385,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.39,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.395,2,TransformerAttribution,False,True
+ViT-B16_APTOS,0.4,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.405,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.41,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.415,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.42,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.425,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.43,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.435,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.44,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.445,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.45,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.455,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.46,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.465,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.47,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.475,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.48,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.485,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.49,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.495,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.5,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.505,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.51,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.515,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.52,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.525,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.53,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.535,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.54,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.545,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.55,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.555,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.56,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.565,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.57,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.575,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.58,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.585,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.59,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.595,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.6,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.605,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.61,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.615,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.62,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.625,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.63,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.635,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.64,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.645,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.65,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.655,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.66,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.665,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.67,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.675,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.68,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.685,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.69,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.695,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.7,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.705,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.71,3,TransformerAttribution,False,True
+ViT-B16_APTOS,0.715,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.72,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.725,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.73,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.735,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.74,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.745,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.75,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.755,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.76,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.765,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.77,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.775,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.78,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.785,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.79,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.795,4,IntegratedGradients,True,True
+ViT-B16_APTOS,0.8,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.805,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.81,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.815,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.82,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.825,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.83,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.835,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.84,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.845,5,IntegratedGradients,True,True
+ViT-B16_APTOS,0.85,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.05,0,(none pass),False,False
+Swin-T_APTOS,0.055,0,(none pass),False,False
+Swin-T_APTOS,0.06,0,(none pass),False,False
+Swin-T_APTOS,0.065,0,(none pass),False,False
+Swin-T_APTOS,0.07,0,(none pass),False,False
+Swin-T_APTOS,0.075,0,(none pass),False,False
+Swin-T_APTOS,0.08,0,(none pass),False,False
+Swin-T_APTOS,0.085,0,(none pass),False,False
+Swin-T_APTOS,0.09,0,(none pass),False,False
+Swin-T_APTOS,0.095,0,(none pass),False,False
+Swin-T_APTOS,0.1,0,(none pass),False,False
+Swin-T_APTOS,0.105,0,(none pass),False,False
+Swin-T_APTOS,0.11,0,(none pass),False,False
+Swin-T_APTOS,0.115,0,(none pass),False,False
+Swin-T_APTOS,0.12,0,(none pass),False,False
+Swin-T_APTOS,0.125,0,(none pass),False,False
+Swin-T_APTOS,0.13,0,(none pass),False,False
+Swin-T_APTOS,0.135,0,(none pass),False,False
+Swin-T_APTOS,0.14,0,(none pass),False,False
+Swin-T_APTOS,0.145,0,(none pass),False,False
+Swin-T_APTOS,0.15,0,(none pass),False,False
+Swin-T_APTOS,0.155,0,(none pass),False,False
+Swin-T_APTOS,0.16,0,(none pass),False,False
+Swin-T_APTOS,0.165,0,(none pass),False,False
+Swin-T_APTOS,0.17,1,TransformerAttribution,False,False
+Swin-T_APTOS,0.175,1,TransformerAttribution,False,False
+Swin-T_APTOS,0.18,1,TransformerAttribution,False,False
+Swin-T_APTOS,0.185,2,GradCAM,False,True
+Swin-T_APTOS,0.19,2,GradCAM,False,True
+Swin-T_APTOS,0.195,2,GradCAM,False,True
+Swin-T_APTOS,0.2,2,GradCAM,False,True
+Swin-T_APTOS,0.205,2,GradCAM,False,True
+Swin-T_APTOS,0.21,3,GradCAM,False,True
+Swin-T_APTOS,0.215,3,GradCAM,False,True
+Swin-T_APTOS,0.22,3,GradCAM,False,True
+Swin-T_APTOS,0.225,3,GradCAM,False,True
+Swin-T_APTOS,0.23,3,GradCAM,False,True
+Swin-T_APTOS,0.235,3,GradCAM,False,True
+Swin-T_APTOS,0.24,3,GradCAM,False,True
+Swin-T_APTOS,0.245,3,GradCAM,False,True
+Swin-T_APTOS,0.25,3,GradCAM,False,True
+Swin-T_APTOS,0.255,3,GradCAM,False,True
+Swin-T_APTOS,0.26,3,GradCAM,False,True
+Swin-T_APTOS,0.265,3,GradCAM,False,True
+Swin-T_APTOS,0.27,3,GradCAM,False,True
+Swin-T_APTOS,0.275,3,GradCAM,False,True
+Swin-T_APTOS,0.28,3,GradCAM,False,True
+Swin-T_APTOS,0.285,3,GradCAM,False,True
+Swin-T_APTOS,0.29,3,GradCAM,False,True
+Swin-T_APTOS,0.295,3,GradCAM,False,True
+Swin-T_APTOS,0.3,3,GradCAM,False,True
+Swin-T_APTOS,0.305,3,GradCAM,False,True
+Swin-T_APTOS,0.31,3,GradCAM,False,True
+Swin-T_APTOS,0.315,3,GradCAM,False,True
+Swin-T_APTOS,0.32,4,GradCAM,False,True
+Swin-T_APTOS,0.325,4,GradCAM,False,True
+Swin-T_APTOS,0.33,4,GradCAM,False,True
+Swin-T_APTOS,0.335,4,GradCAM,False,True
+Swin-T_APTOS,0.34,4,GradCAM,False,True
+Swin-T_APTOS,0.345,4,GradCAM,False,True
+Swin-T_APTOS,0.35,4,GradCAM,False,True
+Swin-T_APTOS,0.355,4,GradCAM,False,True
+Swin-T_APTOS,0.36,4,GradCAM,False,True
+Swin-T_APTOS,0.365,4,GradCAM,False,True
+Swin-T_APTOS,0.37,4,GradCAM,False,True
+Swin-T_APTOS,0.375,4,GradCAM,False,True
+Swin-T_APTOS,0.38,4,GradCAM,False,True
+Swin-T_APTOS,0.385,4,GradCAM,False,True
+Swin-T_APTOS,0.39,4,GradCAM,False,True
+Swin-T_APTOS,0.395,4,GradCAM,False,True
+Swin-T_APTOS,0.4,4,GradCAM,False,True
+Swin-T_APTOS,0.405,4,GradCAM,False,True
+Swin-T_APTOS,0.41,4,GradCAM,False,True
+Swin-T_APTOS,0.415,4,GradCAM,False,True
+Swin-T_APTOS,0.42,4,GradCAM,False,True
+Swin-T_APTOS,0.425,4,GradCAM,False,True
+Swin-T_APTOS,0.43,4,GradCAM,False,True
+Swin-T_APTOS,0.435,4,GradCAM,False,True
+Swin-T_APTOS,0.44,4,GradCAM,False,True
+Swin-T_APTOS,0.445,4,GradCAM,False,True
+Swin-T_APTOS,0.45,4,GradCAM,False,True
+Swin-T_APTOS,0.455,4,GradCAM,False,True
+Swin-T_APTOS,0.46,4,GradCAM,False,True
+Swin-T_APTOS,0.465,4,GradCAM,False,True
+Swin-T_APTOS,0.47,4,GradCAM,False,True
+Swin-T_APTOS,0.475,4,GradCAM,False,True
+Swin-T_APTOS,0.48,4,GradCAM,False,True
+Swin-T_APTOS,0.485,4,GradCAM,False,True
+Swin-T_APTOS,0.49,4,GradCAM,False,True
+Swin-T_APTOS,0.495,4,GradCAM,False,True
+Swin-T_APTOS,0.5,4,GradCAM,False,True
+Swin-T_APTOS,0.505,4,GradCAM,False,True
+Swin-T_APTOS,0.51,4,GradCAM,False,True
+Swin-T_APTOS,0.515,4,GradCAM,False,True
+Swin-T_APTOS,0.52,4,GradCAM,False,True
+Swin-T_APTOS,0.525,4,GradCAM,False,True
+Swin-T_APTOS,0.53,4,GradCAM,False,True
+Swin-T_APTOS,0.535,4,GradCAM,False,True
+Swin-T_APTOS,0.54,4,GradCAM,False,True
+Swin-T_APTOS,0.545,4,GradCAM,False,True
+Swin-T_APTOS,0.55,4,GradCAM,False,True
+Swin-T_APTOS,0.555,4,GradCAM,False,True
+Swin-T_APTOS,0.56,4,GradCAM,False,True
+Swin-T_APTOS,0.565,4,GradCAM,False,True
+Swin-T_APTOS,0.57,4,GradCAM,False,True
+Swin-T_APTOS,0.575,4,GradCAM,False,True
+Swin-T_APTOS,0.58,4,GradCAM,False,True
+Swin-T_APTOS,0.585,4,GradCAM,False,True
+Swin-T_APTOS,0.59,4,GradCAM,False,True
+Swin-T_APTOS,0.595,4,GradCAM,False,True
+Swin-T_APTOS,0.6,4,GradCAM,False,True
+Swin-T_APTOS,0.605,4,GradCAM,False,True
+Swin-T_APTOS,0.61,4,GradCAM,False,True
+Swin-T_APTOS,0.615,4,GradCAM,False,True
+Swin-T_APTOS,0.62,4,GradCAM,False,True
+Swin-T_APTOS,0.625,4,GradCAM,False,True
+Swin-T_APTOS,0.63,4,GradCAM,False,True
+Swin-T_APTOS,0.635,4,GradCAM,False,True
+Swin-T_APTOS,0.64,4,GradCAM,False,True
+Swin-T_APTOS,0.645,4,GradCAM,False,True
+Swin-T_APTOS,0.65,4,GradCAM,False,True
+Swin-T_APTOS,0.655,4,GradCAM,False,True
+Swin-T_APTOS,0.66,4,GradCAM,False,True
+Swin-T_APTOS,0.665,4,GradCAM,False,True
+Swin-T_APTOS,0.67,4,GradCAM,False,True
+Swin-T_APTOS,0.675,4,GradCAM,False,True
+Swin-T_APTOS,0.68,4,GradCAM,False,True
+Swin-T_APTOS,0.685,4,GradCAM,False,True
+Swin-T_APTOS,0.69,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.695,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.7,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.705,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.71,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.715,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.72,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.725,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.73,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.735,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.74,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.745,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.75,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.755,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.76,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.765,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.77,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.775,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.78,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.785,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.79,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.795,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.8,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.805,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.81,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.815,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.82,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.825,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.83,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.835,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.84,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.845,5,IntegratedGradients,True,True
+Swin-T_APTOS,0.85,5,IntegratedGradients,True,True

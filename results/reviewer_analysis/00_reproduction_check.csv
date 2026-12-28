@@ -1,0 +1,41 @@
+run,explainer,metric,reported,recomputed,match
+ViT-B16_IDRiD,AttentionRollout,insertion,0.4869,0.4869,True
+ViT-B16_IDRiD,AttentionRollout,deletion,0.3639,0.3639,True
+ViT-B16_IDRiD,GradCAM,insertion,0.5307,0.5307,True
+ViT-B16_IDRiD,GradCAM,deletion,0.259,0.259,True
+ViT-B16_IDRiD,InputGrad (baseline),insertion,0.4731,0.4731,True
+ViT-B16_IDRiD,InputGrad (baseline),deletion,0.4058,0.4058,True
+ViT-B16_IDRiD,IntegratedGradients,insertion,0.6006,0.6006,True
+ViT-B16_IDRiD,IntegratedGradients,deletion,0.3156,0.3156,True
+ViT-B16_IDRiD,TransformerAttribution,insertion,0.5112,0.5112,True
+ViT-B16_IDRiD,TransformerAttribution,deletion,0.3183,0.3183,True
+Swin-T_IDRiD,GradCAM,insertion,0.5283,0.5283,True
+Swin-T_IDRiD,GradCAM,deletion,0.3097,0.3097,True
+Swin-T_IDRiD,InputGrad (baseline),insertion,0.3556,0.3556,True
+Swin-T_IDRiD,InputGrad (baseline),deletion,0.4198,0.4198,True
+Swin-T_IDRiD,IntegratedGradients,insertion,0.4907,0.4907,True
+Swin-T_IDRiD,IntegratedGradients,deletion,0.3122,0.3122,True
+Swin-T_IDRiD,TokenNorm (Swin surrogate),insertion,0.4588,0.4588,True
+Swin-T_IDRiD,TokenNorm (Swin surrogate),deletion,0.3927,0.3927,True
+Swin-T_IDRiD,TransformerAttribution,insertion,0.4269,0.4269,True
+Swin-T_IDRiD,TransformerAttribution,deletion,0.378,0.378,True
+ViT-B16_APTOS,AttentionRollout,insertion,0.5365,0.5365,True
+ViT-B16_APTOS,AttentionRollout,deletion,0.4542,0.4542,True
+ViT-B16_APTOS,GradCAM,insertion,0.5759,0.5759,True
+ViT-B16_APTOS,GradCAM,deletion,0.356,0.356,True
+ViT-B16_APTOS,InputGrad (baseline),insertion,0.4999,0.4999,True
+ViT-B16_APTOS,InputGrad (baseline),deletion,0.3646,0.3646,True
+ViT-B16_APTOS,IntegratedGradients,insertion,0.6418,0.6418,True
+ViT-B16_APTOS,IntegratedGradients,deletion,0.2776,0.2776,True
+ViT-B16_APTOS,TransformerAttribution,insertion,0.5789,0.5789,True
+ViT-B16_APTOS,TransformerAttribution,deletion,0.3171,0.3171,True
+Swin-T_APTOS,GradCAM,insertion,0.6095,0.6095,True
+Swin-T_APTOS,GradCAM,deletion,0.4185,0.4185,True
+Swin-T_APTOS,InputGrad (baseline),insertion,0.3875,0.3875,True
+Swin-T_APTOS,InputGrad (baseline),deletion,0.461,0.461,True
+Swin-T_APTOS,IntegratedGradients,insertion,0.6128,0.6128,True
+Swin-T_APTOS,IntegratedGradients,deletion,0.3199,0.3199,True
+Swin-T_APTOS,TokenNorm (Swin surrogate),insertion,0.5549,0.5549,True
+Swin-T_APTOS,TokenNorm (Swin surrogate),deletion,0.4704,0.4704,True
+Swin-T_APTOS,TransformerAttribution,insertion,0.4676,0.4676,True
+Swin-T_APTOS,TransformerAttribution,deletion,0.4866,0.4866,True
